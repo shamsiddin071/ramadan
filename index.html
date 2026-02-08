@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramazon Vaqtlari - O'zbekiston</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="islamic-pattern">☪️</div>
+            <h1>Ramazon Muborak</h1>
+            <div class="current-date" id="currentDate"></div>
+        </div>
+
+        <div class="card">
+            <div class="select-wrapper">
+                <label for="citySelect">Viloyatingizni tanlang:</label>
+                <select id="citySelect">
+                    <option value="">Viloyatni tanlang...</option>
+                    <option value="Tashkent" data-lat="41.2995" data-lng="69.2401">Toshkent</option>
+                    <option value="Samarkand" data-lat="39.6270" data-lng="66.9750">Samarqand</option>
+                    <option value="Bukhara" data-lat="39.7747" data-lng="64.4286">Buxoro</option>
+                    <option value="Andijan" data-lat="40.7821" data-lng="72.3442">Andijon</option>
+                    <option value="Namangan" data-lat="40.9983" data-lng="71.6726">Namangan</option>
+                    <option value="Fergana" data-lat="40.3864" data-lng="71.7864">Farg'ona</option>
+                    <option value="Khiva" data-lat="41.3775" data-lng="60.3640">Xiva</option>
+                    <option value="Nukus" data-lat="42.4531" data-lng="59.6103">Nukus</option>
+                    <option value="Termez" data-lat="37.2242" data-lng="67.2783">Termiz</option>
+                    <option value="Qarshi" data-lat="38.8606" data-lng="65.7895">Qarshi</option>
+                    <option value="Jizzakh" data-lat="40.1158" data-lng="67.8422">Jizzax</option>
+                    <option value="Gulistan" data-lat="40.4894" data-lng="68.7842">Guliston</option>
+                    <option value="Urgench" data-lat="41.5500" data-lng="60.6333">Urganch</option>
+                </select>
+            </div>
+
+            <div class="select-wrapper">
+                <label for="dateSelect">Sanani tanlang:</label>
+                <input type="date" id="dateSelect">
+            </div>
+
+            <div id="content">
+                <div class="info-text">
+                    <p>☝️ Yuqorida viloyat va sanani tanlang, keyin Ramazon oyining saharlik va iftorlik vaqtlarini ko'ring.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
